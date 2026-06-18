@@ -1,0 +1,20 @@
+{
+  "skills": ["Python", "PyTorch", "OpenCV", "机器学习", "深度学习"],
+  "projects": [
+    {
+      "name": "图像分类系统",
+      "description": "基于 ResNet 的工业缺陷检测项目，准确率 95%+",
+      "tech_stack": ["Python", "PyTorch", "OpenCV"]
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "某科技公司",
+      "role": "算法工程师",
+      "achievements": [
+        "负责视觉算法研发与模型部署",
+        "优化推理速度提升 30%"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[project]
+name = "jd-filter"
+version = "0.1.0"
+description = "私人招聘分析与求职智能助理"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "config*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
